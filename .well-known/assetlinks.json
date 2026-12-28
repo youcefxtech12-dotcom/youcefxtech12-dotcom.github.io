@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.youcefxtech12_dotcom.twa",
+    "sha256_cert_fingerprints": ["54:5E:E3:25:A5:68:0C:04:A9:80:9D:50:2E:09:AE:17:21:A8:2A:4D:D0:15:F6:FB:30:4D:1B:97:8F:30:E5:A3"]
+  }
+}]
